@@ -4742,5 +4742,25 @@
     "return_pct": 3.8629,
     "tranches_deployed": 4,
     "dividends": []
+  },
+  {
+    "date": "2026-12-15",
+    "voo_price_usd": 633.02,
+    "vt_price_usd": 142.91,
+    "live_usd_myr": 4.1805,
+    "voo_units": 19.713617,
+    "vt_units": 87.151833,
+    "voo_cost_usd": 12518.6104,
+    "vt_cost_usd": 12518.6104,
+    "webull_fee_usd": 5.758561,
+    "total_invested_myr": 100900.0,
+    "total_invested_usd": 25037.2208,
+    "voo_value_myr": 52168.94,
+    "vt_value_myr": 52067.58,
+    "total_value_myr": 104236.52,
+    "return_myr": 3336.52,
+    "return_pct": 3.3068,
+    "tranches_deployed": 4,
+    "dividends": []
   }
 ]
