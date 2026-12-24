@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T04:33:34Z",
+  "generated_at": "2026-12-24T04:39:56Z",
   "start_date": "2026-01-16",
   "all_tranches_deployed_date": "2026-03-09",
-  "days_elapsed": 341,
+  "days_elapsed": 342,
   "purchase_fx_rate": 4.03,
-  "live_usd_myr": 4.1725,
+  "live_usd_myr": 4.15,
   "passive": {
     "total_invested_myr": 100900.0,
     "total_invested_usd": 25037.2208,
-    "current_value_myr": 109215.75,
-    "return_pct": 8.2416,
-    "annualised_return_pct": 8.8466,
-    "fx_gain_myr": 3567.8,
+    "current_value_myr": 109466.91,
+    "return_pct": 8.4905,
+    "annualised_return_pct": 9.0867,
+    "fx_gain_myr": 3004.47,
     "voo_allocation": 0.5,
     "vt_allocation": 0.5,
     "webull_fees_total_usd": 5.758561
@@ -24,7 +24,7 @@
     "last_reported_date": "2026-03-09",
     "is_stale": true
   },
-  "delta_pct": 8.2416,
+  "delta_pct": 8.4905,
   "winner": "passive",
   "history": [
     {
@@ -1961,6 +1961,14 @@
       "passive_return_pct": 8.2416,
       "active_return_pct": 0.0,
       "passive_value_myr": 109215.75,
+      "active_value_myr": 100900.0
+    },
+    {
+      "date": "2026-12-23",
+      "days_since_start": 341,
+      "passive_return_pct": 8.4905,
+      "active_return_pct": 0.0,
+      "passive_value_myr": 109466.91,
       "active_value_myr": 100900.0
     }
   ]
