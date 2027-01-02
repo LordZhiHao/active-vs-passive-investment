@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T05:03:59Z",
+  "generated_at": "2027-01-02T04:37:41Z",
   "start_date": "2026-01-16",
   "all_tranches_deployed_date": "2026-03-09",
-  "days_elapsed": 350,
+  "days_elapsed": 351,
   "purchase_fx_rate": 4.03,
   "live_usd_myr": 4.177,
   "passive": {
@@ -10,7 +10,7 @@
     "total_invested_usd": 25037.2208,
     "current_value_myr": 108701.88,
     "return_pct": 7.7323,
-    "annualised_return_pct": 8.0767,
+    "annualised_return_pct": 8.0528,
     "fx_gain_myr": 3680.47,
     "voo_allocation": 0.5,
     "vt_allocation": 0.5,
@@ -2009,6 +2009,14 @@
       "passive_return_pct": 8.2775,
       "active_return_pct": 0.0,
       "passive_value_myr": 109252.03,
+      "active_value_myr": 100900.0
+    },
+    {
+      "date": "2026-12-31",
+      "days_since_start": 349,
+      "passive_return_pct": 7.7323,
+      "active_return_pct": 0.0,
+      "passive_value_myr": 108701.88,
       "active_value_myr": 100900.0
     },
     {
